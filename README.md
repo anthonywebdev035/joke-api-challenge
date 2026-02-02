@@ -1,0 +1,7 @@
+- Clone the project to your local server root folder
+- open your folder in terminal and run composer update / install
+- Run your local server xammp / laragon
+- create mysql database named "joke_database"
+- if .env not exists create one and copy the contents of env.example to your .env file
+- run php artisan migrate
+- run php artisan serve
